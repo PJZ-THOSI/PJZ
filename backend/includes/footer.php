@@ -1,54 +1,62 @@
-<footer class="cantina-footer">
-
-    <section class="footer-grup">
-        <h2>Grup de treball</h2>
+<!-- // footer.php \\
+    Peu comú de totes les pàgines.
+    Mostra el grup de treball, el contacte, els enllaços i el copyright.
+    Tanca el body i l'html oberts a header.php.
+-->
+<footer>
+    <!-- // GRUP DE TREBALL: membres de l'equip \\ -->
+    <section>
+        <h2></h2>
         <ul>
-            <li>Pol Cervera</li>
-            <li>Joel Vega</li>
-            <li>Zaid Mouedden</li>
+            <li></li>
+            <li></li>
+            <li></li>
         </ul>
     </section>
 
-    <section class="footer-contacte">
-        <h2>Contacte</h2>
+    <!-- // CONTACTE: adreça, telèfon i correu de la cantina \\ -->
+    <section>
+        <h2></h2>
         <address>
             <ul>
                 <li>
-                    <i class="icona icona-ubicacio"></i>
-                    <span>Carrer de l'Exemple, 1</span>
-                    <span>08000 Barcelona</span>
+                    <i></i>
+                    <span></span>
+                    <span></span>
                 </li>
                 <li>
-                    <i class="icona icona-telefon"></i>
-                    <a href="tel:+34930000000">930 000 000</a>
+                    <i></i>
+                    <a href="tel:+34930000000"></a>
                 </li>
                 <li>
-                    <i class="icona icona-email"></i>
-                    <a href="mailto:cantina@exemple.cat">cantina@exemple.cat</a>
+                    <i></i>
+                    <a href="mailto:cantina@exemple.cat"></a>
                 </li>
             </ul>
         </address>
     </section>
 
-    <section class="footer-links">
-        <h2>Enllaços</h2>
+
+    <!-- // ENLLAÇOS: accés ràpid a les pàgines principals \\ -->
+    <section>
+        <h2></h2>
         <nav>
             <ul>
-                <li><a href="index.php">Inici</a></li>
-                <li><a href="compra.php">Comprar</a></li>
-                <li><a href="finalitzacio.php">Finalitzar</a></li>
-                <li><a href="condicions.php">Condicions legals</a></li>
+                <li><a href="index.php"></a></li>
+                <li><a href="compra.php"></a></li>
+                <li><a href="finalitzacio.php"></a></li>
+                <li><a href="condicions.php"></a></li>
             </ul>
         </nav>
     </section>
 
-    <div class="footer-copyright">
-        <p>© 2026 Cantina. Tots els drets reservats.</p>
+
+    <!-- // COPYRIGHT \\ -->
+    <div>
+        <p></p>
     </div>
 
 </footer>
-
-<script type="module" src="js/main.js"></script>
 </body>
 
 </html>

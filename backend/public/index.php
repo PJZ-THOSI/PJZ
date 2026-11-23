@@ -1,17 +1,20 @@
-<?php
-require_once __DIR__ . '/../config/config.php';
-?>
-<!DOCTYPE html>
-<html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>    
-    <?php
-    echo '<a href="' . PAGINA_ADMIN . '">gfhjugfhugef</a>';
-    ?>
+<!-- // index.php \\
+    Pàgina d'inici de la cantina.
+    Presenta la cantina i mostra productes en forma de targeta.
+-->
+<main>
 
-</body>
-</html>
+    <section>
+        <h1></h1>
+
+        <!-- // TARGETA DE PRODUCTE: imatge, nom, descripció i preu \\ -->
+        <article>
+            <img src="" alt="">
+            <h2></h2>
+            <p></p>
+            <p></p>
+            <span></span>
+        </article>
+    </section>
+
+</main>

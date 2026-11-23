@@ -1,33 +1,48 @@
-<header class="cantina-header">
-    <a href="index.php" class="logo">
-        <img src="" alt="">
-        <span class="logo-titol">Cantina</span>
+<!-- // header.php \\
+    Capçalera comuna de totes les pàgines.
+    Obre el document (html, head i body) i mostra el logo,
+    el menú de navegació i les accions de tema i carret.
+    L'html i el body es tanquen a footer.php.
+-->
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cantina</title>
+</head>
+<body>
+<header>
+        <!-- // LOGO: imatge i nom de la cantina, enllaç a l'inici \\ -->
+    <a>
+        <img src="">
+        <span>PJZ</span>
     </a>
-    <p class="eslogan">Eslògan de la cantina</p>
-
-    <button type="button" id="menu-toggle" class="boto-menu">
-        <i class="icona icona-menu"></i>
-        <span class="text-amagat">Obrir menú</span>
+    <!-- // BOTÓ DE MENÚ: obre i tanca la navegació en mòbil \\ -->
+    <button>
+        <i></i>
+        <span></span>
     </button>
-
-    <nav id="menu-principal" class="nav-principal">
+    <!-- // NAVEGACIÓ PRINCIPAL: enllaços a les pàgines de la web \\ -->
+    <nav>
         <ul>
-            <li><a href="index.php" class="actiu">Inici</a></li>
-            <li><a href="compra.php">Comprar</a></li>
-            <li><a href="finalitzacio.php">Finalitzar</a></li>
-            <li><a href="admin.php">Admin</a></li>
-            <li><a href="condicions.php">Política</a></li>
+            <li><a href="index.php"></a></li>
+            <li><a href="compra.php"></a></li>
+            <li><a href="finalitzacio.php"></a></li>
+            <li><a href="admin.php"></a></li>
+            <li><a href="condicions.php"></a></li>
         </ul>
     </nav>
 
-    <div class="header-accions">
-        <button type="button" id="theme-toggle" class="boto-tema">
-            <i class="icona icona-tema"></i>
-            <span class="text-amagat">Canviar tema</span>
+    <!-- // ACCIONS: canvi de tema clar/fosc i accés al carret \\ -->
+    <div>
+        <button id="theme-toggle">
+            <i></i>
+            <span></span>
         </button>
-        <a href="finalitzacio.php" class="carret">
-            <i class="icona icona-carret"></i>
-            <span class="text-amagat">Carret</span>
+        <a href="finalitzacio.php">
+            <i></i>
+            <span></span>
         </a>
     </div>
 </header>

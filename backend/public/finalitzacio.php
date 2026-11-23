@@ -1,69 +1,76 @@
-<?php include '../includes/header.php'; ?>
+<!-- // finalitzacio.php \\
+    Últim pas de la compra.
+    Mostra el resum de la comanda i el formulari amb les dades
+    de contacte del client per confirmar-la.
+-->
+<main>
 
-<main class="cantina-finalitzacio">
-
-    <div class="finalitzacio-capcalera">
-        <h1>Finalitzar compra</h1>
-        <p>Revisa el teu tiquet i omple les teves dades.</p>
+    <!-- // CAPÇALERA DE LA PÀGINA: títol i text d'introducció \\ -->
+    <div>
+        <h1></h1>
+        <p></p>
     </div>
 
-    <p class="finalitzacio-exit">Comanda enviada correctament. Gràcies!</p>
+    <p></p>
 
-    <div class="finalitzacio-contingut">
+    <div>
 
-        <section class="finalitzacio-resum">
-            <div class="resum-capcalera">
-                <h2>Resum de la comanda</h2>
-                <a href="compra.php" class="resum-modificar">Modificar</a>
+        <!-- // RESUM DE LA COMANDA \\ -->
+        <section>
+            <!-- // Títol i enllaç per tornar a la compra i modificar la cistella \\ -->
+            <div>
+                <h2></h2>
+                <a></a>
             </div>
 
-            <table class="resum-taula">
+            <!-- // TAULA DEL RESUM: una fila per producte i el total al peu \\ -->
+            <table>
                 <thead>
                     <tr>
-                        <th>Producte</th>
-                        <th>Quantitat</th>
-                        <th>Preu</th>
-                        <th>Subtotal</th>
+                        <th></th>
+                        <th></th>
+                        <th></th>
+                        <th></th>
                     </tr>
                 </thead>
                 <tbody>
                     <tr>
-                        <td>Nom del producte</td>
-                        <td>1</td>
-                        <td>0,00 €</td>
-                        <td>0,00 €</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
                     </tr>
                 </tbody>
                 <tfoot>
                     <tr>
-                        <th colspan="3">Total</th>
-                        <td>0,00 €</td>
+                        <th></th>
+                        <td></td>
                     </tr>
                 </tfoot>
             </table>
         </section>
+        <!-- // FI RESUM DE LA COMANDA \\ -->
 
-        <section class="finalitzacio-dades">
-            <h2>Les teves dades</h2>
-            <form action="finalitzacio.php" method="post" class="dades-formulari">
-                <label for="nom">Nom</label>
+        <!-- // DADES DEL CLIENT: formulari per confirmar la comanda \\ -->
+        <section>
+            <h2></h2>
+            <form>
+                <label for="nom"></label>
                 <input type="text" id="nom" name="nom" required>
 
-                <label for="telefon">Telèfon</label>
+                <label for="telefon"></label>
                 <input type="tel" id="telefon" name="telefon" required>
 
-                <label for="correu">Correu electrònic</label>
+                <label for="correu"></label>
                 <input type="email" id="correu" name="correu" required>
 
-                <button type="submit" class="boto-confirmar">Confirmar comanda</button>
+                <button type="submit"></button>
             </form>
-            <p class="dades-avis">
-                En confirmar la comanda acceptes les <a href="condicions.php">condicions legals</a>.
-            </p>
+            <!-- // Enllaç a les condicions de compra \\ -->
+            <p><a></a></p>
         </section>
+        <!-- // FI DADES DEL CLIENT \\ -->
 
     </div>
 
 </main>
-
-<?php include '../includes/footer.php'; ?>

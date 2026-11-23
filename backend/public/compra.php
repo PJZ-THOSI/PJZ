@@ -1,36 +1,44 @@
-<?php include '../includes/header.php'; ?>
+<!-- // compra.php \\
+    Pàgina de compra per al client.
+    A l'esquerra, el catàleg de productes; a la dreta, la cistella
+    amb el total i l'enllaç per finalitzar la comanda.
+-->
+<main>
 
-<main class="cantina-compra">
-
-    <section class="compra-productes">
-        <div class="compra-capcalera">
-            <div class="compra-titols">
-                <h1>Comprar</h1>
-                <p>Tria els productes i afegeix-los al teu tiquet.</p>
+    <!-- // CATÀLEG DE PRODUCTES \\ -->
+    <section>
+        <!-- // CAPÇALERA DEL CATÀLEG: títol, descripció i text informatiu \\ -->
+        <div>
+            <div>
+                <h1></h1>
+                <p></p>
             </div>
-            <p class="compra-franja">Esmorzar · 8:00 – 11:00</p>
+            <p></p>
         </div>
 
-        <nav class="compra-filtres">
-            <a href="compra.php" class="filtre actiu">Tots</a>
-            <a href="compra.php?categoria=categoria" class="filtre">Categoria</a>
+        <!-- // FILTRES: enllaços per canviar la categoria de productes que es mostra \\ -->
+        <nav>
+            <a></a>
+            <a></a>
         </nav>
 
-        <div class="compra-graella">
+        <!-- // GRAELLA DE PRODUCTES: una targeta (article) per producte \\ -->
+        <div>
 
-            <article class="targeta-producte">
-                <img src="" alt="Nom del producte" class="targeta-imatge">
-                <div class="targeta-cos">
-                    <p class="targeta-categoria">Categoria</p>
-                    <h2 class="targeta-titol">Nom del producte</h2>
-                    <p class="targeta-descripcio">Descripció del producte.</p>
-                    <p class="targeta-alergens">Al·lèrgens: </p>
-                    <div class="targeta-peu">
-                        <span class="targeta-preu">0,00 €</span>
-                        <form action="compra.php" method="post">
-                            <input type="hidden" name="accio" value="afegir">
-                            <input type="hidden" name="id" value="">
-                            <button type="submit" class="boto-afegir">Afegir</button>
+            <article>
+                <img src="" alt="Nom del producte">
+                <div>
+                    <p></p>
+                    <h2></h2>
+                    <p></p>
+                    <p></p>
+                    <!-- // PREU I BOTÓ D'AFEGIR: envia l'id del producte per posar-lo a la cistella \\ -->
+                    <div>
+                        <span></span>
+                        <form>
+                            <input>
+                            <input>
+                            <button></button>
                         </form>
                     </div>
                 </div>
@@ -38,35 +46,40 @@
 
         </div>
     </section>
+    <!-- // FI CATÀLEG DE PRODUCTES \\ -->
 
-    <aside class="compra-tiquet">
-        <div class="tiquet-capcalera">
-            <i class="icona icona-tiquet"></i>
-            <h2>El teu tiquet</h2>
-            <span class="tiquet-quantitat">0 productes</span>
-            <button>Buidar tiquet</button>
+    <!-- // CISTELLA \\ -->
+    <aside>
+        <!-- // CAPÇALERA DE LA CISTELLA: icona, títol, nombre de productes i botó per buidar-la \\ -->
+        <div>
+            <i></i>
+            <h2></h2>
+            <span></span>
+            <button></button>
         </div>
 
-        <ul class="tiquet-llista">
+        <!-- // LÍNIES DE LA CISTELLA: un li per producte afegit, amb botó per treure'l \\ -->
+        <ul>
             <li>
-                <i class="icona icona-item"></i>
-                <span>Plàtan</span>
-                <span>Preu €</span>
-                <span>Total €</span>
-                <button>Eliminar</button> <!--Temporal-->
+                <i></i>
+                <span></span>
+                <span></span>
+                <span></span>
+                <button></button>
             </li>
         </ul>
 
-        <p class="tiquet-buit">Encara no has afegit cap producte.</p> <!--Activa y desactiva-->
+        <p></p>
 
-        <div class="tiquet-total">
-            <span>Total</span>
-            <span class="total-preu">0,00 €</span>
+        <!-- // TOTAL DE LA COMANDA \\ -->
+        <div>
+            <span></span>
+            <span></span>
         </div>
 
-        <a href="finalitzacio.php" class="boto-finalitzar">Finalitzar compra</a>
+        <!-- // ENLLAÇ PER FINALITZAR LA COMANDA \\ -->
+        <a></a>
     </aside>
+    <!-- // FI CISTELLA \\ -->
 
 </main>
-
-<?php include '../includes/footer.php'; ?>

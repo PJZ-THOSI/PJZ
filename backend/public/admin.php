@@ -1,28 +1,87 @@
-<?php include '../includes/header.php'; ?>
-
-<main class="cantina-login">
-    <section class="login-targeta">
-        <img src="img/logo.png" alt="" class="login-logo">
-
-        <h1 id="login-titol">Benvingut/da</h1>
-        <p class="login-instruccions">
-            Accés reservat al personal de la cantina. Introdueix el teu usuari i contrasenya.
-            Si no la recordes, contacta amb l'administrador.
-        </p>
-
-        <p class="login-error" role="alert">Usuari o contrasenya incorrectes.</p>
-
-        <form class="login-formulari" action="admin.php" method="post">
-            <label for="usuari">Usuari</label>
-            <input type="text" id="usuari" name="usuari" autocomplete="username" required>
-
-            <label for="contrasenya">Contrasenya</label>
-            <input type="password" id="contrasenya" name="contrasenya" autocomplete="current-password" required>
-
-            <button type="submit">Iniciar sessió</button>
-        </form>
-
+<!-- // comandes.php \\
+    Panell d'administració – pestanya "Comandes".
+    Llista totes les comandes rebudes i enllaça al tiquet de cadascuna.
+-->
+<main>
+    <!-- // CAPÇALERA DEL PANELL: títol, dades de la sessió i botó per tancar-la \\ -->
+    <section>
+        <div>
+            <h1></h1>
+            <p><strong></strong></p>
+        </div>
+        <button></button>
     </section>
-</main>
 
-<?php include '../includes/footer.php'; ?>
+    <!-- // PESTANYES DEL PANELL: canvien entre Comandes i Productes \\ -->
+    <nav>
+        <ul>
+            <li>
+                <a>
+                    <i></i>
+                    <span></span>
+                </a>
+            </li>
+            <li>
+                <a>
+                    <i></i>
+                    <span></span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- // TAULA DE COMANDES: una fila per comanda \\ -->
+    <div>
+        <table>
+            <thead>
+                <tr>
+                    <th></th>
+                    <th></th>
+                    <th></th>
+                    <th></th>
+                    <th></th>
+                    <th></th>
+                    <th></th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- // FILA DE COMANDA (d'exemple): codi, client, data i hora, estat i enllaç al tiquet \\ -->
+                <tr>
+                    <td><code></code></td>
+                    <td>
+                        <span></span>
+                        <span></span>
+                    </td>
+                    <td>
+                        <time>
+                            <span></span>
+                            <span></span>
+                        </time>
+                    </td>
+                    <td></td>
+                    <td></td>
+                    <td><span></span></td>
+                    <td><a></a></td>
+                </tr>
+                <tr>
+                    <td><code></code></td>
+                    <td>
+                        <span></span>
+                        <span></span>
+                    </td>
+                    <td>
+                        <time>
+                            <span></span>
+                            <span></span>
+                        </time>
+                    </td>
+                    <td></td>
+                    <td></td>
+                    <td><span></span></td>
+                    <td><a></a></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    <!-- // FI TAULA DE COMANDES \\ -->
+</main>

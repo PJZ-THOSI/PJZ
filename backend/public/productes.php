@@ -1,87 +1,93 @@
-<?php include '../includes/header.php'; 
+<!-- // productes.php \\
+    Panell d'administració – pestanya "Productes".
+    Permet afegir productes nous i gestionar (editar / esborrar)
+    els que ja hi ha al catàleg.
+-->
+<main>
 
-require_once '../includes/funcions.php';
-$productes = carregarProductes();
-?>
-
-<main class="cantina-productes">
-
-    <nav class="admin-pestanyes">
+    <!-- // PESTANYES DEL PANELL: canvien entre Comandes i Productes \\ -->
+    <nav>
         <ul>
             <li>
-                <a href="comandes.php" class="pestanya">
-                    <i class="icona icona-tiquet"></i>
-                    Comandes
-                    <span class="comptador">2</span>
+                <a>
+                    <i></i>
+                    <span></span>
                 </a>
             </li>
             <li>
-                <a href="productes.php" class="pestanya">
-                    <i class="icona icona-caixa"></i>
-                    Productes
-                    <span class="comptador">7</span>
+                <a>
+                    <i></i>
+                    <span></span>
                 </a>
             </li>
         </ul>
     </nav>
 
-    <section class="productes-capcalera">
-        <h1>Gestió de productes</h1>
-        <p>Afegeix, elimina i edita productes</p>
+    <!-- // CAPÇALERA DE LA PESTANYA: títol i descripció \\ -->
+    <section>
+        <h1></h1>
+        <p></p>
     </section>
 
-    <section class="productes-panell">
-        <h2>Nou producte</h2>
-        <form action="productes.php" method="post">
-            <label for="nom">Nom</label>
+    <!-- // AFEGIR PRODUCTE: formulari per crear un producte nou \\ -->
+    <section>
+        <h2></h2>
+        <form>
+            <!-- // Dades bàsiques del producte \\ -->
+            <label for="nom"></label>
             <input type="text" id="nom" name="nom">
-            <label for="descripcio">Descripció</label>
+            <label for="descripcio"></label>
             <input type="text" id="descripcio" name="descripcio">
-            <label for="preu">Preu</label>
+            <label for="preu"></label>
             <input type="number" id="preu" name="preu" min="0" step="0.01">
-            <label for="url">URL de la imatge</label>
+            <label for="url"></label>
             <input type="text" id="url" name="url">
 
-            <label for="esmorzar">Esmorzar</label>
+            <!-- // Franges en què es ven el producte (se'n pot marcar més d'una) \\ -->
+            <label for="esmorzar"></label>
             <input type="checkbox" id="esmorzar" name="esmorzar">
-            <label for="berenar">Berenar</label>
+            <label for="berenar"></label>
             <input type="checkbox" id="berenar" name="berenar">
-            <label for="dinar">Dinar</label>
+            <label for="dinar"></label>
             <input type="checkbox" id="dinar" name="dinar">
 
-            <button type="submit">Afegir producte</button>
+            <button type="submit"></button>
         </form>
     </section>
+    <!-- // FI AFEGIR PRODUCTE \\ -->
 
-    <section class="productes-llista">
-        <h2>Productes</h2>
+    <!-- // LLISTAT DE PRODUCTES: una fila per producte amb les accions d'esborrar i editar \\ -->
+    <section>
+        <h2></h2>
 
-        <table class="producte-card">
+        <table>
             <thead>
                 <tr>
                     <th></th>
-                    <th>Nom</th>
-                    <th>Preu</th>
-                    <th>Eliminar</th>
-                    <th>Editar</th>
+                    <th></th>
+                    <th></th>
+                    <th></th>
+                    <th></th>
                 </tr>
             </thead>
             <tbody>
                 <tr>
-                    <td><i class="icona icona-producte"></i></td>
-                    <td class="producte-nom">Patates</td>
-                    <td class="producte-preu">2.99</td>
+                    <td><i></i></td>
+                    <td></td>
+                    <td></td>
 
+                    <!-- // ESBORRAR: envia per POST perquè modifica dades \\ -->
                     <td>
-                        <form action="productes.php" method="post">
-                            <button type="submit" class="boto-suprimir"><span class="text-amagat">Eliminar</span></button>
+                        <form>
+                            <button><span></span></button>
                         </form>
                     </td>
 
+                    <!-- // EDITAR: envia l'id per GET per carregar el producte al formulari \\ -->
                     <td>
-                        <form action="productes.php" method="get">
-                            <button type="submit" class="boto-editar"><span class="text-amagat">Editar</span></button>
-                            <input type="hidden" name="id" value="1">
+                        <form>
+                            <button><span></span></button>
+                            <input>
                         </form>
                     </td>
 
@@ -90,6 +96,6 @@ $productes = carregarProductes();
         </table>
 
     </section>
+    <!-- // FI LLISTAT DE PRODUCTES \\ -->
 
 </main>
-<?php include '../includes/footer.php'; ?>
