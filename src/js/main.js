@@ -1,0 +1,1 @@
+import '../../backend/css/src/scss/style.scss';

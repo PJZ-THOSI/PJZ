@@ -1,0 +1,10 @@
+@use '../abstracts/variables' as *;
+
+:root {
+    --color-fons: #{$light-bg};
+    --color-superficie: #{$light-card};
+    --color-vora: #{$light-border};
+    --color-text: #{$brand-black};
+    --color-text-suau: #{$light-muted};
+    --color-accent: #{$brand-blue};
+}

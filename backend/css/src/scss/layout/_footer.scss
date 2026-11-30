@@ -1,0 +1,89 @@
+// PEU DE PÀGINA \\
+.cantina-footer {
+    display: grid;
+    grid-template-columns: repeat(3, auto);
+    justify-content: space-around;
+    gap: 2rem;
+    padding: 2rem 1.5rem 1rem;
+    background-color: var(--color-superficie);
+    border-top: 1px solid var(--color-vora);
+    color: var(--color-text-suau);
+
+    
+    &__titol {
+        margin: 0 0 1rem;
+        font-size: 1.1rem;
+        color: var(--color-text);
+    }
+
+    &__llista {
+        display: flex;
+        flex-direction: column;
+        gap: 0.75rem;
+        margin: 0;
+    }
+
+    &__item {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+    }
+
+    &__icona {
+        font-size: 1.1rem;
+        color: var(--color-accent);
+    }
+
+    &__enllac {
+        transition: color 0.2s;
+
+        &:hover {
+            color: var(--color-accent);
+        }
+    }
+
+    
+    &__copyright {
+        grid-column: 1 / -1;
+        padding-top: 1rem;
+        border-top: 1px solid var(--color-vora);
+        text-align: center;
+        font-size: 0.875rem;
+
+        p {
+            margin: 0;
+        }
+    }
+}
+
+// TAULETA: dues columnes i els enllaços a sota \\
+@media screen and (max-width: 1024px) {
+    .cantina-footer {
+        grid-template-columns: repeat(2, auto);
+
+        &__seccio--enllacos {
+            grid-column: 1 / -1;
+            justify-self: center;
+            text-align: center;
+        }
+
+        &__seccio--enllacos &__llista {
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1.5rem;
+        }
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .cantina-footer {
+        grid-template-columns: 1fr;
+        justify-items: center;
+        text-align: center;
+
+        &__item {
+            justify-content: center;
+        }
+    }
+}

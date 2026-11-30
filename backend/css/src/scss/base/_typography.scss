@@ -1,0 +1,36 @@
+@font-face {
+    font-family: 'IcoFont';
+    src: url('http://localhost:5173/src/assets/fonts/icomoon.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+.icon-location:before {
+    font-family: 'IcoFont';
+    content: "\e947";
+}
+
+.icon-phone:before {
+    font-family: 'IcoFont';
+    content: "\e942";
+}
+
+.icon-drawer2:before {
+    font-family: 'IcoFont';
+    content: "\e95d";
+}
+
+.icon-cart:before {
+    font-family: 'IcoFont';
+    content: "\e93a";
+}
+
+.icon-contrast:before {
+    font-family: 'IcoFont';
+    content: "\e9d5";
+}
+
+.icon-menu:before {
+    font-family: 'IcoFont';
+    content: "\e9bd";
+}

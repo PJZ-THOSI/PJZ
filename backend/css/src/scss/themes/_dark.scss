@@ -1,0 +1,11 @@
+@use 'sass:color';
+@use '../abstracts/variables' as *;
+
+.tema-fosc {
+    --color-fons: #{$dark-bg};
+    --color-superficie: #{$dark-card};
+    --color-vora: #{$dark-input};
+    --color-text: #{$brand-white};
+    --color-text-suau: #{$dark-muted};
+    --color-accent: #{color.adjust($brand-blue, $lightness: 25%)};
+}

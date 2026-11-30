@@ -1,0 +1,91 @@
+// CAPÇALERA \\
+.cantina-header {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    align-items: center;
+    padding: 1.5rem;
+    background-color: var(--color-superficie);
+    border-bottom: 1px solid var(--color-vora);
+    color: var(--color-text);
+
+    &__logo {
+        display: flex;
+        align-items: center;
+        justify-self: center;
+        gap: 1.5rem;
+    }
+
+    &__imatge {
+        width: 56px;
+    }
+
+    &__nom {
+        font-weight: bold;
+    }
+
+    &__menu {
+        display: none;
+    }
+
+    &__nav {
+        justify-self: center;
+    }
+
+    &__llista {
+        display: flex;
+        gap: 3rem;
+        list-style: none;
+        margin: 0;
+        padding: 0;
+    }
+
+    &__enllac {
+        font-weight: 500;
+        transition: color 0.2s;
+
+        &:hover {
+            color: var(--color-accent);
+        }
+    }
+
+    &__accions {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 2rem;
+    }
+
+    &__tema,
+    &__carret,
+    &__menu {
+        align-items: center;
+        gap: 0.5rem;
+        transition: color 0.2s;
+
+        &:hover {
+            color: var(--color-accent);
+        }
+    }
+
+    &__tema,
+    &__carret {
+        display: flex;
+    }
+
+    [class^='icon-'] {
+        font-size: 1.5rem;
+    }
+}
+
+
+@media screen and (max-width: 768px) {
+
+    .cantina-header__menu {
+        justify-self: center;
+        display: flex;
+    }
+
+    .cantina-header__nav {
+        display: none;
+    }
+}
